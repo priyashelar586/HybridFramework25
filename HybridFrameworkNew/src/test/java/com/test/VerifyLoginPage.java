@@ -37,7 +37,7 @@ public class VerifyLoginPage extends Base {
 			System.out.println("Current Test case is passed");
 		}
 		else {
-			System.out.println(" 354");
+			System.out.println(" 123456");
 		}
 		
 
